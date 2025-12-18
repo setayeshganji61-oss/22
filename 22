@@ -7,4 +7,5 @@ cin>>x;
 while(x!=0)
 {s=s*10+x%10;
 x=x/10;
-}
+cout<<"Reverse of input numbers is:"<<s<<endl;
+}//and of main
