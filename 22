@@ -1,0 +1,10 @@
+#include <iostream>
+using namespace std;
+int main()
+{                             سوال 9فصل4
+int x,s=0;
+cin>>x;
+while(x!=0)
+{s=s*10+x%10;
+x=x/10;
+}
